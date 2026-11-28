@@ -15,20 +15,22 @@
     <a class="home" href="index.html"><img class="logo" src="icon-256.png" alt=""><span class="wordmark">VīForge</span></a>
     <nav class="top-links">
       <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy</a>
+      <a href="legal.html">Legal</a>
+      <a href="support.html">Support</a>
     </nav>
   </header>
 
   <h1>Support</h1>
-  <p class="updated">We're here to help.</p>
+  <p class="updated">We're here to help. VīForge is on iPhone only for now.</p>
 
-  <div class="card">
+  <div class="card" id="contact">
     <h2>Contact us</h2>
-    <p>For account issues, bugs, billing questions, or anything else, email us at
-      <a class="contact" href="mailto:helpdesk@viforge.net">helpdesk@viforge.net</a>.
-      You can also submit a ticket directly from the app via Account &rarr; Help &amp; Support.
-      It reaches the same inbox, and we typically respond within a few business days.
-    </p>
+    <p>For account issues, bugs, billing questions, or anything else, email us:</p>
+    <div class="email-row">
+      <a class="email" href="mailto:helpdesk@viforge.net">helpdesk@viforge.net</a>
+      <button class="copy" type="button" data-copy="helpdesk@viforge.net">Copy</button>
+    </div>
+    <p>You can also submit a ticket in the app under Account &rarr; Help &amp; Support. It reaches the same inbox, and we typically respond within a few business days. For legal questions: <a class="contact" href="mailto:legal@viforge.net">legal@viforge.net</a>.</p>
   </div>
 
   <section>
@@ -52,5 +54,15 @@
 
   <footer>&copy; 2026 VīForge. All rights reserved.</footer>
 </div>
+<script>
+document.querySelectorAll('button.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var text = b.getAttribute('data-copy');
+    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 2000); };
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copy this address:', text); });
+    else window.prompt('Copy this address:', text);
+  });
+});
+</script>
 </body>
 </html>

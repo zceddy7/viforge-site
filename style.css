@@ -112,3 +112,37 @@ footer {
   .hero .wordmark { font-size: 38px; }
   nav.top-links { gap: 14px; }
 }
+
+/* ── Download + platform note ── */
+a.store {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #000; color: #fff; text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 12px;
+  padding: 10px 22px; margin: 4px 0 10px;
+}
+a.store svg { width: 22px; height: 22px; fill: #fff; }
+a.store .small { display: block; font-size: 11px; line-height: 1.1; opacity: 0.85; }
+a.store .big { display: block; font-size: 19px; font-weight: 600; line-height: 1.2; }
+a.store:hover { border-color: var(--teal); }
+.platform { color: var(--muted); font-size: 14px; margin: 0 0 26px; }
+.platform strong { color: var(--text-dim); }
+
+/* ── Contact ── */
+.email-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 6px 0 12px; }
+.email-row .email { font-size: 18px; font-weight: 700; color: var(--teal); text-decoration: none; }
+button.copy {
+  font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  color: var(--text); background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 10px; padding: 6px 14px;
+}
+button.copy:hover { border-color: var(--teal); }
+
+/* ── Legal archive ── */
+ul.versions { list-style: none; padding-left: 0; }
+ul.versions li { margin-bottom: 8px; }
+.badge {
+  display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px;
+  font-size: 12px; font-weight: 700; color: #04201c; background: var(--teal);
+}
+.archive-note { color: var(--muted); font-size: 14px; text-align: center; margin: -12px 0 22px; }
+p.confirm { color: var(--text); font-weight: 600; }
