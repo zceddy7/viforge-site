@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VīForge Support</title>
+<meta name="description" content="Help with VīForge: subscriptions, your account, units, reporting and more.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,55 +15,59 @@
   <header class="top">
     <a class="home" href="index.html"><img class="logo" src="icon-256.png" alt=""><span class="wordmark">VīForge</span></a>
     <nav class="top-links">
-      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="contact.html">Contact</a>
       <a href="legal.html">Legal</a>
-      <a href="support.html">Support</a>
     </nav>
   </header>
 
   <h1>Support</h1>
-  <p class="updated">We're here to help. VīForge is on iPhone only for now.</p>
-
-  <div class="card" id="contact">
-    <h2>Contact us</h2>
-    <p>For account issues, bugs, billing questions, or anything else, email us:</p>
-    <div class="email-row">
-      <a class="email" href="mailto:helpdesk@viforge.net">helpdesk@viforge.net</a>
-      <button class="copy" type="button" data-copy="helpdesk@viforge.net">Copy</button>
-    </div>
-    <p>You can also submit a ticket in the app under Account &rarr; Help &amp; Support. It reaches the same inbox, and we typically respond within a few business days. For legal questions: <a class="contact" href="mailto:legal@viforge.net">legal@viforge.net</a>.</p>
-  </div>
+  <p class="updated">Answers to common questions. VīForge is on iPhone only for now.</p>
 
   <section>
-    <h2>Frequently Asked Questions</h2>
+    <h2>Getting started</h2>
+
+    <h3>Where is everything?</h3>
+    <p>Five areas sit in the bar along the bottom (Home, Workouts, Diet, Sleep and Social), and Messages and your Profile are at the top right. Each page shows a short guide the first time you open it. The <a class="contact" href="features.html">Features</a> page walks through all of them.</p>
+
+    <h3>How do I make VīForge fit me?</h3>
+    <p>Open Profile &rarr; Account and fill in User Information, Equipment &amp; Limitations, and Goals and Direction. The more VīForge knows, the better it plans your workouts and meals.</p>
+
+    <h3>How do I change my units (lbs/kg)?</h3>
+    <p>Go to Profile &rarr; Account &rarr; User Information and choose Imperial or Metric.</p>
+  </section>
+
+  <section>
+    <h2>Account and Premium</h2>
 
     <h3>How do I cancel my subscription?</h3>
-    <p>Subscriptions are managed through the App Store. Go to your iPhone's Settings &rarr; your name &rarr; Subscriptions &rarr; VīForge, and choose Cancel Subscription.</p>
+    <p>Subscriptions are managed by Apple. Go to your iPhone's Settings &rarr; your name &rarr; Subscriptions &rarr; VīForge, and choose Cancel Subscription. Refunds are requested from Apple as well.</p>
+
+    <h3>I bought Premium but the app doesn't show it</h3>
+    <p>Go to Profile &rarr; Account &rarr; Settings and tap Restore Purchases while signed in to the same Apple Account you paid with.</p>
 
     <h3>How do I delete my account?</h3>
-    <p>Open the app, go to Settings &rarr; Privacy &amp; Security &rarr; Delete Account. This permanently removes your account and personal data, subject to the retention terms in our Privacy Policy.</p>
+    <p>Go to Profile &rarr; Account &rarr; Settings &rarr; Delete Account. You have 7 days to change your mind, then your account and personal data are removed, except the legal records described in our <a class="contact" href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>Problems and reports</h2>
 
     <h3>I found a bug or something isn't working</h3>
-    <p>Please email <a class="contact" href="mailto:helpdesk@viforge.net">helpdesk@viforge.net</a> with a description of the issue and, if possible, a screenshot. Include your device model and iOS version if it's a display or crash issue.</p>
+    <p>Send a ticket from Profile &rarr; Account &rarr; Help &amp; Support, or email <a class="contact" href="mailto:support@viforge.net">support@viforge.net</a> with what happened and, if you can, a screenshot. For display problems or crashes, include your iPhone model and iOS version.</p>
 
     <h3>I want to report inappropriate content or another user</h3>
-    <p>Use the Report button available on posts, comments, profiles, and messages within the app. Our moderation team reviews all reports. For urgent safety concerns, email <a class="contact" href="mailto:helpdesk@viforge.net">helpdesk@viforge.net</a> directly.</p>
-
-    <h3>How do I change my unit system (lbs/kg)?</h3>
-    <p>Go to Settings &rarr; Preferences to switch between Imperial and Metric units at any time.</p>
+    <p>Use the Report button on posts, comments, profiles and messages. Our team reviews every report. See <a class="contact" href="contact.html">Contact Us</a> for safety, abuse and copyright addresses.</p>
   </section>
+
+  <div class="card center">
+    <h2>Still need help?</h2>
+    <p>Every way to reach us, and which address to use, is on one page.</p>
+    <div class="links"><a href="contact.html">Contact Us</a></div>
+  </div>
 
   <footer>&copy; 2026 VīForge. All rights reserved.</footer>
 </div>
-<script>
-document.querySelectorAll('button.copy').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var text = b.getAttribute('data-copy');
-    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 2000); };
-    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copy this address:', text); });
-    else window.prompt('Copy this address:', text);
-  });
-});
-</script>
 </body>
 </html>

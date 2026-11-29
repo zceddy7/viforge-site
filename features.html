@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VīForge Features</title>
+<meta name="description" content="A tour of VīForge: the seven areas of the app and the tools on each page.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#111827">
+<meta name="apple-itunes-app" content="app-id=6759182557">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18 22 4-4"/><path d="m2 6 4-4"/><path d="m3 10 7-7"/><path d="m14 21 7-7"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/><path d="M10 2c1 .5 2 2 2 5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  </defs>
+</svg>
+<div class="wrap wide">
+  <header class="top">
+    <a class="home" href="index.html"><img class="logo" src="icon-256.png" alt=""><span class="wordmark">VīForge</span></a>
+    <nav class="top-links">
+      <a href="features.html" aria-current="page">Features</a>
+      <a href="support.html">Support</a>
+      <a href="contact.html">Contact</a>
+      <a href="legal.html">Legal</a>
+    </nav>
+  </header>
+
+  <h1>Inside VīForge</h1>
+  <p class="updated">Workouts, diet, sleep and the people who keep you going, in one app. Here's what's on every page.</p>
+
+  <!-- How the app is laid out -->
+  <section class="area" style="--c1:#3B82F6;--c2:#14B8A6">
+    <h2>Seven areas, two bars</h2>
+    <p>Every page in VīForge sits under one of seven areas. Five live in the bar along the bottom of the screen, and two sit at the top right.</p>
+    <div class="layout-diagram">
+      <svg viewBox="0 0 640 330" role="img" aria-labelledby="layout-t">
+        <title id="layout-t">The VīForge screen: Messages and Profile at the top right; Home, Workouts, Diet, Sleep and Social along the bottom.</title>
+        <rect x="170" y="10" width="300" height="310" rx="34" fill="#0b1220" stroke="#374151" stroke-width="2"/>
+        <rect x="182" y="22" width="276" height="44" rx="12" fill="#111827"/>
+        <text x="198" y="50" fill="#f9fafb" font-size="16" font-weight="800">VīForge</text>
+        <g fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#i-chat" x="396" y="32" width="22" height="22"/>
+          <use href="#i-user" x="426" y="32" width="22" height="22"/>
+        </g>
+        <rect x="196" y="82" width="248" height="58" rx="14" fill="none" stroke="url(#g-bt)" stroke-width="2"/>
+        <rect x="196" y="150" width="120" height="78" rx="14" fill="none" stroke="#F59E0B" stroke-width="2"/>
+        <rect x="324" y="150" width="120" height="78" rx="14" fill="none" stroke="#10B981" stroke-width="2"/>
+        <text x="320" y="116" fill="#9ca3af" font-size="12" text-anchor="middle">the page you're on</text>
+        <rect x="182" y="250" width="276" height="58" rx="12" fill="#111827"/>
+        <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#i-home" x="196" y="260" width="22" height="22" stroke="#3B82F6"/>
+          <use href="#i-dumbbell" x="250" y="260" width="22" height="22" stroke="#d1d5db"/>
+          <use href="#i-apple" x="304" y="260" width="22" height="22" stroke="#d1d5db"/>
+          <use href="#i-moon" x="358" y="260" width="22" height="22" stroke="#d1d5db"/>
+          <use href="#i-users" x="412" y="260" width="22" height="22" stroke="#d1d5db"/>
+        </g>
+        <g fill="#9ca3af" font-size="10" text-anchor="middle">
+          <text x="207" y="298">Home</text><text x="261" y="298">Workouts</text><text x="315" y="298">Diet</text><text x="369" y="298">Sleep</text><text x="423" y="298">Social</text>
+        </g>
+        <g fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4">
+          <path d="M448 43 H520"/><path d="M200 279 H120"/>
+        </g>
+        <g font-size="13" font-weight="700">
+          <text x="528" y="38" fill="#f9fafb">Messages</text>
+          <text x="528" y="56" fill="#f9fafb">Profile</text>
+          <text x="112" y="275" fill="#f9fafb" text-anchor="end">Five main</text>
+          <text x="112" y="293" fill="#f9fafb" text-anchor="end">areas</text>
+        </g>
+        <defs><linearGradient id="g-bt" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs>
+      </svg>
+    </div>
+    <div class="area-grid">
+      <a class="area-chip" href="#home" style="--c1:#3B82F6;--c2:#14B8A6"><svg><use href="#i-home"/></svg>Home</a>
+      <a class="area-chip" href="#workouts" style="--c1:#F59E0B;--c2:#F97316"><svg><use href="#i-dumbbell"/></svg>Workouts</a>
+      <a class="area-chip" href="#diet" style="--c1:#10B981;--c2:#14B8A6"><svg><use href="#i-apple"/></svg>Diet</a>
+      <a class="area-chip" href="#sleep" style="--c1:#8B5CF6;--c2:#A78BFA"><svg><use href="#i-moon"/></svg>Sleep</a>
+      <a class="area-chip" href="#social" style="--c1:#14B8A6;--c2:#3B82F6"><svg><use href="#i-users"/></svg>Social</a>
+      <a class="area-chip" href="#messages" style="--c1:#3B82F6;--c2:#8B5CF6"><svg><use href="#i-chat"/></svg>Messages</a>
+      <a class="area-chip" href="#profile" style="--c1:#7c3aed;--c2:#db2777"><svg><use href="#i-user"/></svg>Profile</a>
+    </div>
+  </section>
+
+  <!-- The daily loop -->
+  <section class="area" style="--c1:#3B82F6;--c2:#14B8A6">
+    <h2>How it fits together</h2>
+    <p>You log your day, VīForge scores it, and the next day's plan adjusts. Workouts, meals and sleep feed the same daily report, so you see how each one affects the others.</p>
+    <div class="flow">
+      <div class="flow-step" style="--c1:#F59E0B;--c2:#10B981"><b>1. Log</b><span>a workout, a meal, last night's sleep</span></div>
+      <div class="flow-arrow" aria-hidden="true"></div>
+      <div class="flow-step" style="--c1:#3B82F6;--c2:#14B8A6"><b>2. Daily Report</b><span>how yesterday went, on Home each morning</span></div>
+      <div class="flow-arrow" aria-hidden="true"></div>
+      <div class="flow-step" style="--c1:#8B5CF6;--c2:#A78BFA"><b>3. Diagnostics</b><span>a score and what to change</span></div>
+      <div class="flow-arrow" aria-hidden="true"></div>
+      <div class="flow-step" style="--c1:#F59E0B;--c2:#F97316"><b>4. Coach</b><span>next workout goes up, holds or eases off</span></div>
+    </div>
+  </section>
+
+  <!-- HOME -->
+  <section class="area" id="home" style="--c1:#3B82F6;--c2:#14B8A6">
+    <div class="area-head"><span class="area-icon"><svg><use href="#i-home"/></svg></span><div><h2>Home</h2><p class="lead">Your dashboard: a recap of yesterday and your biggest goals.</p></div></div>
+    <div class="two">
+      <ul class="tools">
+        <li><b>Daily Report</b> how your workouts, meals and sleep went yesterday, with a weekly recap once you have a week in.</li>
+        <li><b>Focus Goals</b> your biggest goals, from a lift to a bedtime, and how close you are to each one.</li>
+        <li><b>Challenges and invites</b> challenges you're in and groups that want you to join.</li>
+        <li><b>Page guides</b> the first time you open any page, a short guide shows what's on it.</li>
+      </ul>
+      <div class="mock" style="--c1:#3B82F6;--c2:#14B8A6">
+        <div class="mock-title">Daily Report</div>
+        <div class="mock-score"><span class="ring" style="--p:82;--c:#14B8A6"><i>82</i></span><span>Yesterday's score</span></div>
+        <div class="mock-row"><span>Workout</span><span class="bar"><i style="width:90%;background:#F59E0B"></i></span></div>
+        <div class="mock-row"><span>Diet</span><span class="bar"><i style="width:74%;background:#10B981"></i></span></div>
+        <div class="mock-row"><span>Sleep</span><span class="bar"><i style="width:81%;background:#8B5CF6"></i></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKOUTS -->
+  <section class="area" id="workouts" style="--c1:#F59E0B;--c2:#F97316">
+    <div class="area-head"><span class="area-icon"><svg><use href="#i-dumbbell"/></svg></span><div><h2>Workouts</h2><p class="lead">Plan your weeks, train, and let VīForge coach the next session.</p></div></div>
+    <div class="two">
+      <ul class="tools">
+        <li><b>This week and Today</b> tap any day to see its workout, or start today's right from the page.</li>
+        <li><b>Favorites and Cardio Quickstart</b> starred workouts in one tap, and quick cardio, including outdoor GPS cardio.</li>
+        <li><b>Calendar and Programs</b> Repeating programs you design, or Dynamic programs VīForge builds around your goal <span class="pill">Premium</span>.</li>
+        <li><b>Workout Builder</b> standard, circuit, HIIT, EMOM and more, with warm-up, main part and cool-down. Auto Build makes one for you <span class="pill">Premium</span>.</li>
+        <li><b>Coach</b> each exercise moves up, holds or eases off based on how your last sets felt.</li>
+        <li><b>Timer</b> a stopwatch with laps, or time up to 10 people at once.</li>
+        <li><b>Injury Prevention</b> this week's load against your usual, muscle balance, and an injury compendium.</li>
+        <li><b>Diagnostic and History</b> a training score with what to change <span class="pill">Premium</span>, and every workout you've logged.</li>
+      </ul>
+      <div class="mock" style="--c1:#F59E0B;--c2:#F97316">
+        <div class="mock-title">This week</div>
+        <div class="week">
+          <span class="d done">M</span><span class="d done">T</span><span class="d">W</span><span class="d today">T</span><span class="d">F</span><span class="d">S</span><span class="d">S</span>
+        </div>
+        <div class="mock-card"><small>TODAY'S WORKOUT</small><b>Upper Body Strength</b><span>6 exercises · about 50 min</span></div>
+        <div class="mock-btn" style="--c1:#F59E0B;--c2:#F97316">Start Workout</div>
+      </div>
+    </div>
+    <div class="flow small">
+      <div class="flow-step" style="--c1:#F59E0B;--c2:#F97316"><b>Plan</b><span>Calendar, Programs</span></div>
+      <div class="flow-arrow" aria-hidden="true"></div>
+      <div class="flow-step" style="--c1:#F59E0B;--c2:#F97316"><b>Train</b><span>Today, Timer, Builder</span></div>
+      <div class="flow-arrow" aria-hidden="true"></div>
+      <div class="flow-step" style="--c1:#F59E0B;--c2:#F97316"><b>Review</b><span>History, Diagnostic, Injury</span></div>
+    </div>
+  </section>
+
+  <!-- DIET -->
+  <section class="area" id="diet" style="--c1:#10B981;--c2:#14B8A6">
+    <div class="area-head"><span class="area-icon"><svg><use href="#i-apple"/></svg></span><div><h2>Diet</h2><p class="lead">Log what you eat and drink and see how your day adds up.</p></div></div>
+    <div class="two">
+      <ul class="tools">
+        <li><b>Log</b> food, drinks, water or a saved meal, searched from a large food database or your own pantry.</li>
+        <li><b>Today's Progress</b> calories, protein, carbs, fat and water against your targets.</li>
+        <li><b>Fasting</b> start a fasting timer and end it when you eat, or log a past fast.</li>
+        <li><b>Recipes</b> search by name, or filter by goal, eating style and ingredients <span class="pill">Premium</span>. Recipes adjust for your elevation.</li>
+        <li><b>Create Plan</b> a meal plan around your calories, macros, allergies, effort and budget, with a shopping list.</li>
+        <li><b>Pantry</b> your own ingredients with their nutrition.</li>
+        <li><b>Diagnostic and History</b> an eating score with what to change <span class="pill">Premium</span>, and everything you've logged.</li>
+      </ul>
+      <div class="mock" style="--c1:#10B981;--c2:#14B8A6">
+        <div class="mock-title">Today's Progress</div>
+        <div class="mock-row"><span>Calories</span><span class="bar"><i style="width:68%;background:#10B981"></i></span><em>1,640 / 2,400</em></div>
+        <div class="mock-row"><span>Protein</span><span class="bar"><i style="width:72%;background:#14B8A6"></i></span><em>130 / 180 g</em></div>
+        <div class="mock-row"><span>Carbs</span><span class="bar"><i style="width:60%;background:#22C55E"></i></span><em>150 / 250 g</em></div>
+        <div class="mock-row"><span>Water</span><span class="bar"><i style="width:55%;background:#3B82F6"></i></span><em>55 / 100 oz</em></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLEEP -->
+  <section class="area" id="sleep" style="--c1:#8B5CF6;--c2:#A78BFA">
+    <div class="area-head"><span class="area-icon"><svg><use href="#i-moon"/></svg></span><div><h2>Sleep</h2><p class="lead">Set a schedule, log each night and see how well you really rest.</p></div></div>
+    <div class="two">
+      <ul class="tools">
+        <li><b>Sleep Schedule</b> the bedtime and wake time you're aiming for.</li>
+        <li><b>Log Sleep</b> record how last night went.</li>
+        <li><b>Score</b> how well you slept and how close you stayed to your schedule.</li>
+        <li><b>Cooldown</b> when to start winding down so you reach bed on time.</li>
+        <li><b>Diagnostic and History</b> a sleep score with what to change <span class="pill">Premium</span>, and every night you've logged.</li>
+      </ul>
+      <div class="mock" style="--c1:#8B5CF6;--c2:#A78BFA">
+        <div class="mock-title">Last Night</div>
+        <div class="mock-score"><span class="ring" style="--p:88;--c:#8B5CF6"><i>88</i></span><span>7 h 40 min</span></div>
+        <div class="sched"><span>Cooldown <b>9:45 PM</b></span><span>Bedtime <b>10:30 PM</b></span><span>Wake <b>6:15 AM</b></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL -->
+  <section class="area" id="social" style="--c1:#14B8A6;--c2:#3B82F6">
+    <div class="area-head"><span class="area-icon"><svg><use href="#i-users"/></svg></span><div><h2>Social</h2><p class="lead">Train with other people and share what works.</p></div></div>
+    <ul class="tools cols">
+      <li><b>Groups</b> join one or start your own. Each group has a focus: workouts, diet, sleep or general health.</li>
+      <li><b>Events</b> events you're going to and ones you can join, in groups or open to everyone.</li>
+      <li><b>Challenges</b> head-to-head or group challenges on lifts, times, totals and more, with safety notes for the risky ones.</li>
+      <li><b>Marketplace</b> workouts, recipes and ingredients other people shared. Save, rate, or share your own.</li>
+      <li><b>Accountability Partners</b> pair up with someone so you keep each other on track.</li>
+      <li><b>Invites</b> groups and events that invited you.</li>
+    </ul>
+  </section>
+
+  <!-- MESSAGES -->
+  <section class="area" id="messages" style="--c1:#3B82F6;--c2:#8B5CF6">
+    <div class="area-head"><span class="area-icon"><svg><use href="#i-chat"/></svg></span><div><h2>Messages</h2><p class="lead">Your private chats, at the top right of every page.</p></div></div>
+    <ul class="tools cols">
+      <li><b>Chats</b> one on one, with your groups, and with your partner. Share photos, polls, challenges and workouts.</li>
+      <li><b>Requests</b> messages from people you haven't chatted with yet wait here until you accept.</li>
+      <li><b>Support</b> replies from the VīForge team.</li>
+      <li><b>Safety</b> shared photos are checked before anyone else sees them, and teens are kept apart from adults they don't know.</li>
+    </ul>
+  </section>
+
+  <!-- PROFILE -->
+  <section class="area" id="profile" style="--c1:#7c3aed;--c2:#db2777">
+    <div class="area-head"><span class="area-icon"><svg><use href="#i-user"/></svg></span><div><h2>Profile</h2><p class="lead">Your badges, your public profile and your Account.</p></div></div>
+    <ul class="tools cols">
+      <li><b>Public and Private View</b> see exactly what other people see.</li>
+      <li><b>Achievements</b> badges for training, eating well and sleeping. Pin your favorites to your profile.</li>
+      <li><b>Learn</b> the science behind your training, nutrition and sleep, with the studies it comes from.</li>
+      <li><b>Account</b> your details and body stats, equipment and limitations, goals and direction, settings, and Help &amp; Support. The more VīForge knows, the better it coaches you.</li>
+    </ul>
+  </section>
+
+  <section class="area cta" style="--c1:#3B82F6;--c2:#14B8A6">
+    <h2>Try it</h2>
+    <p>VīForge is free to download. Premium adds Dynamic programs, Auto Build, the three Diagnostics and recipe filters.</p>
+    <a class="store" href="https://apps.apple.com/app/id6759182557" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.7c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.67zM14.1 5.94c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.67 1.37-.58.67-1.09 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg><span><span class="small">Download on the</span><span class="big">App Store</span></span></a>
+    <p class="platform"><strong>iPhone only for now.</strong> VīForge isn't available on Android or the web yet.</p>
+  </section>
+
+  <footer>&copy; 2026 VīForge. All rights reserved.</footer>
+</div>
+</body>
+</html>

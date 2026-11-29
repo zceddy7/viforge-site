@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact VīForge</title>
+<meta name="description" content="How to reach VīForge: help, privacy requests, safety, abuse, copyright and legal notices.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#111827">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="home" href="index.html"><img class="logo" src="icon-256.png" alt=""><span class="wordmark">VīForge</span></a>
+    <nav class="top-links">
+      <a href="features.html">Features</a>
+      <a href="support.html">Support</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="legal.html">Legal</a>
+    </nav>
+  </header>
+
+  <h1>Contact Us</h1>
+  <p class="updated">Pick the address that fits, so the right person sees it first. We usually reply within a few business days.</p>
+
+  <p class="emergency"><strong>If someone is in danger right now, call 911 or your local emergency number first.</strong></p>
+
+  <div class="card contact-card" style="--c1:#3B82F6;--c2:#14B8A6">
+    <h2>Help with the app</h2>
+    <p>Your account, signing in, bugs, Premium, ideas, or anything not listed below.</p>
+    <div class="email-row"><a class="email" href="mailto:support@viforge.net">support@viforge.net</a><button class="copy" type="button" data-copy="support@viforge.net">Copy</button></div>
+    <p class="note">In the app: Profile &rarr; Account &rarr; Help &amp; Support sends a ticket to the same team. Premium is billed by Apple, so cancellations and refunds go through your iPhone's Settings &rarr; your name &rarr; Subscriptions.</p>
+  </div>
+
+  <div class="card contact-card" style="--c1:#8B5CF6;--c2:#A78BFA">
+    <h2>Privacy and your data</h2>
+    <p>A copy of your data, correcting it, deleting it, or any question about our <a class="contact" href="privacy.html">Privacy Policy</a>. Parents or guardians of a child under 13 can write here too.</p>
+    <div class="email-row"><a class="email" href="mailto:privacy@viforge.net">privacy@viforge.net</a><button class="copy" type="button" data-copy="privacy@viforge.net">Copy</button></div>
+    <p class="note">Please write from the email on your account so we can confirm it's you. You can also delete your account yourself under Profile &rarr; Account &rarr; Settings.</p>
+  </div>
+
+  <div class="card contact-card" style="--c1:#EF4444;--c2:#F97316">
+    <h2>Safety</h2>
+    <p>A worry about someone's safety, a threat, or a request from law enforcement.</p>
+    <div class="email-row"><a class="email" href="mailto:safety@viforge.net">safety@viforge.net</a><button class="copy" type="button" data-copy="safety@viforge.net">Copy</button></div>
+  </div>
+
+  <div class="card contact-card" style="--c1:#F59E0B;--c2:#F97316">
+    <h2>Report abuse</h2>
+    <p>Harassment, spam, impersonation, or someone misusing VīForge. If it's in the app, the fastest way is the Report button on the post, message or profile.</p>
+    <div class="email-row"><a class="email" href="mailto:abuse@viforge.net">abuse@viforge.net</a><button class="copy" type="button" data-copy="abuse@viforge.net">Copy</button></div>
+  </div>
+
+  <div class="card contact-card" style="--c1:#14B8A6;--c2:#10B981">
+    <h2>Copyright</h2>
+    <p>If something in VīForge uses your work without permission, send our Copyright Agent a notice with the details listed in <a class="contact" href="terms.html">Terms of Service section 8.1</a>. Counter-notices go here too.</p>
+    <div class="email-row"><a class="email" href="mailto:copyright@viforge.net">copyright@viforge.net</a><button class="copy" type="button" data-copy="copyright@viforge.net">Copy</button></div>
+    <p class="note">Copyright Agent, ViForge LLC, 3097 Chasewood Drive, Ammon, Idaho 83406. Phone: (208) 390-1749.</p>
+  </div>
+
+  <div class="card contact-card" style="--c1:#6B7280;--c2:#9CA3AF">
+    <h2>Legal notices</h2>
+    <p>Questions about our <a class="contact" href="terms.html">Terms of Service</a>, and formal legal notices.</p>
+    <div class="email-row"><a class="email" href="mailto:legal@viforge.net">legal@viforge.net</a><button class="copy" type="button" data-copy="legal@viforge.net">Copy</button></div>
+  </div>
+
+  <footer>&copy; 2026 VīForge. All rights reserved.</footer>
+</div>
+<script>
+document.querySelectorAll('button.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var text = b.getAttribute('data-copy');
+    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 2000); };
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copy this address:', text); });
+    else window.prompt('Copy this address:', text);
+  });
+});
+</script>
+</body>
+</html>
